@@ -1,0 +1,20 @@
+<resources>
+    <string name="app_name">SongCraft Studio Ultra</string>
+    <string name="sign_in">Sign In</string>
+    <string name="sign_up">Sign Up</string>
+    <string name="email">Email</string>
+    <string name="password">Password</string>
+    <string name="display_name">Display Name</string>
+    <string name="create_project">Create Project</string>
+    <string name="project_title">Project Title</string>
+    <string name="settings">Settings</string>
+    <string name="profile">Profile</string>
+    <string name="discover">Discover</string>
+    <string name="search_users">Find Collaborators</string>
+    <string name="voice_to_text">Voice to Text</string>
+    <string name="start_recording">Start Recording</string>
+    <string name="stop_recording">Stop</string>
+    <string name="apply_promo_code">Apply Promo Code</string>
+    <string name="backup_restore">Backup & Restore</string>
+    <string name="cloud_sync">Cloud Sync</string>
+</resources>

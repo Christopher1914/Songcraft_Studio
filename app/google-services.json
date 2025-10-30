@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "922922047241",
+    "project_id": "songcraft-studio",
+    "storage_bucket": "songcraft-studio.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:922922047241:android:6bffa0655c3df4280ce5d8",
+        "android_client_info": {
+          "package_name": "com.songcraft.studio"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "922922047241-pf4lgc8qs5v4llqbceulesbqo182lrqg.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.songcraft.studio",
+            "certificate_hash": "bd07c1b15f675b8810026ac459c927ea103b9b72"
+          }
+        },
+        {
+          "client_id": "922922047241-tmqrjldgr5o38k5h0ul41cg1as6bmllm.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBTJzbwl6WqqKt-mlpttPiiCvILmLwF9k8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "922922047241-tmqrjldgr5o38k5h0ul41cg1as6bmllm.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
